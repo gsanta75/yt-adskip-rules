@@ -1,0 +1,66 @@
+{
+  "version": "2026.12.02.1552",
+  "hash": "befe1727cc17",
+  "schema": 1,
+  "features": {
+    "prune": true,
+    "fastForward": true,
+    "hide": true
+  },
+  "prunePaths": [
+    "[].playerResponse.adPlacements",
+    "[].playerResponse.adSlots",
+    "adPlacements",
+    "adSlots",
+    "endpoint.watchEndpoint.unserializedPrefetchData.playerResponse.adPlacements",
+    "endpoint.watchEndpoint.unserializedPrefetchData.playerResponse.adSlots",
+    "endpoint.watchEndpoint.unserializedPrefetchData.playerResponse.playerAds",
+    "entries.[-].command.reelWatchEndpoint.adClientParams.isAd",
+    "playerAds",
+    "playerResponse.adPlacements",
+    "playerResponse.adSlots",
+    "playerResponse.playerAds",
+    "reelWatchSequenceResponse.entries.[-].command.reelWatchEndpoint.adClientParams.isAd"
+  ],
+  "hideSelectors": [
+    "#contents > ytd-rich-item-renderer:has(> ytd-ad-slot-renderer)",
+    "#description-inner > ytd-merch-shelf-renderer > #main.ytd-merch-shelf-renderer",
+    "#masthead-ad",
+    "#shopping-timely-shelf",
+    "#shorts-inner-container > .ytd-shorts:has(> .ytd-reel-video-renderer > ytd-ad-slot-renderer)",
+    "#sticker-layer",
+    "#toast:has(> #text-container > yt-formatted-string#text.yt-notification-action-renderer)",
+    ".grid.ytd-browse > #primary > .style-scope > .ytd-rich-grid-renderer > .ytd-rich-grid-renderer > .ytd-ad-slot-renderer",
+    ".ytd-rich-item-renderer.style-scope > .ytd-rich-item-renderer > .ytd-ad-slot-renderer.style-scope",
+    ".ytd-section-list-renderer > .ytd-item-section-renderer > ytd-search-pyv-renderer.ytd-item-section-renderer",
+    ".ytd-two-column-browse-results-renderer > ytd-rich-grid-renderer > #masthead-ad.ytd-rich-grid-renderer",
+    ".ytd-watch-flexy > .ytd-watch-next-secondary-results-renderer > ytd-ad-slot-renderer.ytd-watch-next-secondary-results-renderer",
+    ".ytd-watch-flexy > ytd-merch-shelf-renderer > #main.ytd-merch-shelf-renderer",
+    ".ytp-ad-overlay-container",
+    ".ytp-suggested-action > .ytp-suggested-action-badge",
+    "ad-slot-renderer",
+    "lazy-list > ad-slot-renderer",
+    "yt-overlay-product-sticker",
+    "ytd-ad-slot-renderer",
+    "ytd-item-section-renderer > .ytd-item-section-renderer > ytd-ad-slot-renderer.style-scope",
+    "ytd-rich-item-renderer:has(> #content > ytd-ad-slot-renderer)",
+    "ytm-companion-ad-renderer",
+    "ytm-companion-slot[data-content-type] > ytm-companion-ad-renderer",
+    "ytm-promoted-sparkles-web-renderer",
+    "ytm-promoted-video-renderer",
+    "ytm-rich-item-renderer > ad-slot-renderer"
+  ],
+  "adShowingSelectors": [
+    ".html5-video-player.ad-showing",
+    "#movie_player.ad-showing",
+    ".ad-interrupting"
+  ],
+  "skipButtonSelectors": [
+    ".ytp-skip-ad-button",
+    ".ytp-ad-skip-button",
+    ".ytp-ad-skip-button-modern",
+    ".ytp-ad-skip-button-container button",
+    "ytm-skip-ad-button button"
+  ],
+  "maxAdSeekSeconds": 120
+}
