@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.02.1552",
-  "hash": "befe1727cc17",
+  "version": "2026.12.17.1304",
+  "hash": "3f9eacc3c4c2",
   "schema": 1,
   "features": {
     "prune": true,
@@ -48,7 +48,7 @@
     "ytm-companion-slot[data-content-type] > ytm-companion-ad-renderer",
     "ytm-promoted-sparkles-web-renderer",
     "ytm-promoted-video-renderer",
-    "ytm-rich-item-renderer > ad-slot-renderer"
+    "ytm-rich-item-renderer:has(> ad-slot-renderer)"
   ],
   "adShowingSelectors": [
     ".html5-video-player.ad-showing",
