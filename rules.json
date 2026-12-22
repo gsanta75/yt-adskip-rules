@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.17.1304",
-  "hash": "3f9eacc3c4c2",
+  "version": "2026.12.22.1400",
+  "hash": "b9a4384960f7",
   "schema": 1,
   "features": {
     "prune": true,
@@ -38,6 +38,7 @@
     ".ytd-watch-flexy > ytd-merch-shelf-renderer > #main.ytd-merch-shelf-renderer",
     ".ytp-ad-overlay-container",
     ".ytp-suggested-action > .ytp-suggested-action-badge",
+    ".ytp-timely-shelf-overlay",
     "ad-slot-renderer",
     "lazy-list > ad-slot-renderer",
     "yt-overlay-product-sticker",
