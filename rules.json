@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.26.1302",
-  "hash": "b9a4384960f7",
+  "version": "2026.12.28.0632",
+  "hash": "664e60885eac",
   "schema": 1,
   "features": {
     "prune": true,
@@ -8,13 +8,8 @@
     "hide": true
   },
   "prunePaths": [
-    "[].playerResponse.adPlacements",
-    "[].playerResponse.adSlots",
     "adPlacements",
     "adSlots",
-    "endpoint.watchEndpoint.unserializedPrefetchData.playerResponse.adPlacements",
-    "endpoint.watchEndpoint.unserializedPrefetchData.playerResponse.adSlots",
-    "endpoint.watchEndpoint.unserializedPrefetchData.playerResponse.playerAds",
     "entries.[-].command.reelWatchEndpoint.adClientParams.isAd",
     "playerAds",
     "playerResponse.adPlacements",
@@ -29,7 +24,6 @@
     "#shopping-timely-shelf",
     "#shorts-inner-container > .ytd-shorts:has(> .ytd-reel-video-renderer > ytd-ad-slot-renderer)",
     "#sticker-layer",
-    "#toast:has(> #text-container > yt-formatted-string#text.yt-notification-action-renderer)",
     ".grid.ytd-browse > #primary > .style-scope > .ytd-rich-grid-renderer > .ytd-rich-grid-renderer > .ytd-ad-slot-renderer",
     ".ytd-rich-item-renderer.style-scope > .ytd-rich-item-renderer > .ytd-ad-slot-renderer.style-scope",
     ".ytd-section-list-renderer > .ytd-item-section-renderer > ytd-search-pyv-renderer.ytd-item-section-renderer",
