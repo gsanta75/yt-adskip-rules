@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.28.2228",
-  "hash": "b9a4384960f7",
+  "version": "2026.12.29.1957",
+  "hash": "9b7929726de6",
   "schema": 1,
   "features": {
     "prune": true,
@@ -29,7 +29,6 @@
     "#shopping-timely-shelf",
     "#shorts-inner-container > .ytd-shorts:has(> .ytd-reel-video-renderer > ytd-ad-slot-renderer)",
     "#sticker-layer",
-    "#toast:has(> #text-container > yt-formatted-string#text.yt-notification-action-renderer)",
     ".grid.ytd-browse > #primary > .style-scope > .ytd-rich-grid-renderer > .ytd-rich-grid-renderer > .ytd-ad-slot-renderer",
     ".ytd-rich-item-renderer.style-scope > .ytd-rich-item-renderer > .ytd-ad-slot-renderer.style-scope",
     ".ytd-section-list-renderer > .ytd-item-section-renderer > ytd-search-pyv-renderer.ytd-item-section-renderer",
